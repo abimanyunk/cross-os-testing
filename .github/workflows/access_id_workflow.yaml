@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Deploy app
-        run: echo "Access Key ${{ vars.ACCESS_ID }}"
+        run: echo 'The ACCESS_ID is "${{ vars.ACCESS_ID }}:"'
