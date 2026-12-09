@@ -14,4 +14,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Deploy app
-        run: echo "Deploying app..."
+        run: echo "Access Key ${{ vars.ACCESS_ID }}"
