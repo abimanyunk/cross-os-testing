@@ -1,10 +1,6 @@
 name: deploy-app
 
 on:
-  pull_request:
-    types: [opened, synchronize]
-    branches:
-      - main
   push:
     branches:
       - main
